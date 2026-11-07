@@ -1,0 +1,4 @@
+individual+household+electric+power+consumption/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

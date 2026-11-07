@@ -1,0 +1,18 @@
+L'intelligence artificielle transforme profondément notre manière de comprendre le monde et de traiter l'information.
+Depuis l'apparition des réseaux de neurones profonds, les modèles capables d'analyser des séquences ont connu des progrès remarquables.
+Au début, les réseaux de neurones récurrents, appelés RNN, permettaient de lire un texte mot par mot ou caractère par caractère.
+Cependant, les RNN souffraient d'un problème majeur : la perte de mémoire sur de longues séquences, connue sous le nom de disparition du gradient.
+Pour résoudre cette difficulté, les chercheurs ont inventé les réseaux LSTM et GRU, qui utilisent des portes pour conserver l'information importante.
+Malgré ces améliorations, le traitement séquentiel restait lent car chaque étape dépendait de la précédente, empêchant le calcul parallèle.
+En deux mille dix-sept, l'architecture Transformer a révolutionné le domaine du traitement automatique des langues.
+Grâce au mécanisme d'auto-attention, un Transformer peut relier directement n'importe quels mots d'une phrase, quelle que soit la distance qui les sépare.
+Cette capacité permet d'entraîner des modèles beaucoup plus grands sur des quantités massives de données textuelles.
+Deux grandes familles de modèles ont émergé à partir de cette architecture : les modèles de type GPT et les modèles de type BERT.
+Les modèles GPT utilisent uniquement le décodeur du Transformer avec un masque causal pour prédire le mot ou le caractère suivant.
+Ils excellent dans la génération de texte fluide, la rédaction d'articles, la programmation assistée et le dialogue interactif.
+À l'inverse, les modèles BERT utilisent l'encodeur du Transformer avec une attention bidirectionnelle.
+Ils lisent la phrase dans les deux sens afin de comprendre le contexte complet et de retrouver des mots masqués.
+Aujourd'hui, ces architectures sont également appliquées aux séries temporelles, à la vision par ordinateur et à la prévision énergétique.
+Comprendre leur fonctionnement interne est essentiel pour concevoir des systèmes fiables, efficaces et adaptés à chaque problème.
+La pratique sur de petits modèles permet d'assimiler concrètement les mécanismes d'attention, d'encodage positionnel et de normalisation.
+Chaque expérience nous rapproche d'une maîtrise plus fine de l'apprentissage profond moderne.
